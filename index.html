@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Globe Weather</title>
+  <link rel="stylesheet" href="style.css">
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">🌍 Globe Weather</div>
+    <!-- Dark Mode Toggle -->
+    <label class="switch">
+      <input type="checkbox" id="darkModeToggle">
+      <span class="slider round"></span>
+    </label>
+  </nav>
+  <div class="container">
+    <!-- Hero / Home Section -->
+    <div class="hero" id="home">
+      <h1>Country & Capital Weather Explorer</h1>
+      <p>Search any country to see its details and live weather updates.</p>
+      <div class="search-box">
+        <input type="text" id="countryInput" placeholder="Enter country name">
+        <button id="searchBtn">Search</button>
+        <button id="geoBtn">🌍 Use My Location</button>
+        <!-- Results Card -->
+        <div id="results" class="results">
+          <p>Search results will appear here...</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Search Box -->
+
+  </div>
+
+
+
+  <!-- Footer -->
+  <div class="footer">
+    © 2025 Globe Weather | Built with ❤️ by <strong>Poushali Mukherjee </strong>
+  </div>
+
+  <!-- Scripts -->
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
